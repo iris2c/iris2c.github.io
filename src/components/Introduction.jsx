@@ -5,12 +5,12 @@ import './Introduction.css'
 const copy = {
   en: {
     name: translations.en.name, alias: 'Iris',
-    intro: 'My research interests include speech recognition, speech large language model, multimodal representation learning, artificial intelligence, computational intelligence.',
+    intro: 'My research interests include speech recognition and understanding, speech large language model, multimodal representation learning, artificial intelligence, computational intelligence.',
     company: 'AISpeech', member: 'IEEE Senior Member', publications: 'View publications',
   },
   zh: {
     name: '张冲', alias: 'Iris',
-    intro: '从事语音识别、语音大模型、多模态表征学习、人工智能、计算智能相关研究',
+    intro: '从事语音识别与理解、语音大模型、多模态表征学习、人工智能、计算智能相关研究',
     company: '思必驰科技股份有限公司', member: 'IEEE 高级会员', publications: '查看论文',
   },
 }
