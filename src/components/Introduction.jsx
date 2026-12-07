@@ -26,12 +26,14 @@ export default function Introduction() {
       </picture>
       <div className="shell profile-inner">
         <div className="profile-copy">
-          <img className="profile-portrait" src="/images/photo.webp"
-            alt={portait.photo} width="600" height="800" />
-          <h1 id="profile-name" className="profile-identity">
-            <span>{portait.name}</span>{' '}
-            <span className="profile-alias">{portait.alias}</span>
-          </h1>
+          <div className="profile-heading">
+            <img className="profile-portrait" src="/images/photo.webp"
+              alt={portait.photo} width="600" height="800" />
+            <h1 id="profile-name" className="profile-identity">
+              <span>{portait.name}</span>{' '}
+              {portait.alias && <span className="profile-alias">{portait.alias}</span>}
+            </h1>
+          </div>
           <p className="affiliation">
             <span>{portait.company}</span>
             <span>{portait.role}</span>
